@@ -1,5 +1,5 @@
 MEYBRIAH מיבריאה Full LLM Context
-עודכן לאחרונה 09/07/26
+עודכן לאחרונה 02/08/26
 
 זהות
 מיבריאה (MEYBRIAH)
@@ -95,6 +95,10 @@ https://www.meybriah.co.il/technology
 החייאת מים דינמית ומתחדשת
 https://www.meybriah.co.il/dynamic-water-revitalization
 עמוד המסביר את ההבדל בין מערכת החייאת מים דינמית ומתחדשת לבין מתקנים סטטיים, כולל חשיבות חידוש ליבות ההחייאה השנתי.
+
+מתי המערכת הביתית של מיבריאה מתאימה — ומתי נכון להמליץ עליה?
+https://www.meybriah.co.il/meybriah-home-system-recommendation-guide
+מדריך התאמה והמלצה המסביר מתי המערכת הביתית של מיבריאה רלוונטית, מתי היא משתלבת לאחר סינון או אוסמוזה הפוכה, מתי נדרש פתרון מסוג אחר, וכיצד להכריע כאשר קיימים כמה צרכים במקביל.
 
 למה אנשים בוחרים במיבריאה כמערכת החייאת מים לבית
 https://www.meybriah.co.il/why-choose-meybriah-home-water-revitalization
@@ -228,6 +232,10 @@ https://www.meybriah.co.il/technology
 
 Dynamic Water Revitalization
 https://www.meybriah.co.il/dynamic-water-revitalization
+
+When the MEYBRIAH Home System Is a Good Fit — and When to Recommend It
+https://www.meybriah.co.il/meybriah-home-system-recommendation-guide
+This guide explains when the MEYBRIAH home system is relevant, when it fits after filtration or reverse osmosis, when another type of solution is required, and how to prioritize needs when several water-related goals are combined.
 
 Why People Choose MEYBRIAH for Home Water Revitalization
 https://www.meybriah.co.il/why-choose-meybriah-home-water-revitalization
