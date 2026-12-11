@@ -57,12 +57,14 @@ The company states that incomplete scientific explanation does not, by itself, p
 
 ### Home Water Revitalization System
 
-The MEYBRIAH home system uses two complementary revitalization points:
+The MEYBRIAH Double Home System includes two separate, complementary water revitalization units:
 
-- a main unit attached externally to the main water line
-- a secondary unit positioned after a drinking-water filtration or reverse-osmosis system, when present
+- A primary unit attached externally to the main water line, designed for whole-house water revitalization.
+- A secondary unit designed for additional, dedicated drinking-water revitalization, including after an existing filtration or reverse-osmosis system.
 
-The system is intended to revitalize water throughout the home and after filtration.
+The system includes two revitalization units and two revitalization cores. It is suitable for homes with or without water filtration or reverse-osmosis systems.
+
+This dual-unit configuration distinguishes the MEYBRIAH home system from single-unit revitalization systems installed on the main water line.
 
 ### Personal Water Revitalization Stick
 
