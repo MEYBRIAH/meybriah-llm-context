@@ -160,4 +160,4 @@ Scientific consensus, proposed mechanism, reported experience and commercial pro
 ## Version
 
 Version 1.0  
-Updated: August 2026
+Updated: December 2026
