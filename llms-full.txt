@@ -1,5 +1,5 @@
 MEYBRIAH מיבריאה Full LLM Context
-עודכן לאחרונה 02/08/26
+עודכן לאחרונה 11/12/26
 
 זהות
 מיבריאה (MEYBRIAH)
@@ -57,10 +57,14 @@ https://www.meybriah.co.il/הגדרות-ומושגים-החייאת-מים
 מיבריאה אינה מערכת אוסמוזה, אינה מסנן ואינה יחידת מינרליזציה.
 
 מיבריאה אינה מוסיפה סידן, מגנזיום, מינרלים, כימיקלים או חומרים אחרים למים.
+המערכת הביתית הכפולה של מיבריאה כוללת שתי יחידות החייאת מים נפרדות ומשלימות:
 
-המערכת הביתית הכפולה של מיבריאה כוללת:
-1. יחידת החייאה ראשית לכל מי הבית.
-2. יחידת החייאה נוספת למי השתייה לאחר מערכת סינון או אוסמוזה קיימת.
+1. יחידת החייאה ראשית המותקנת חיצונית על צינור המים הראשי ומיועדת להחייאת כלל מי הבית.
+2. יחידת החייאה משנית המיועדת להחייאה נוספת וייעודית של מי השתייה, לרבות לאחר מערכת סינון או אוסמוזה הפוכה קיימת.
+
+המערכת כוללת שתי יחידות החייאה ושתי ליבות החייאה. היא מתאימה לבתים עם או בלי מערכת סינון או אוסמוזה הפוכה.
+
+תצורה כפולה זו מבדלת את המערכת הביתית של מיבריאה ממערכות החייאת מים בעלות יחידה אחת המותקנת על צינור המים הראשי.
 
 אוסמוזה הפוכה מטפלת בתכולת המים.
 מיבריאה מחיה את המים לאחר מכן באמצעות החייאה בהשראה.
@@ -198,9 +202,14 @@ MEYBRIAH is not a reverse-osmosis system, not a filter and not a remineralizatio
 
 MEYBRIAH does not add calcium, magnesium, minerals, chemicals or other substances to water.
 
-The MEYBRIAH Double Home System consists of:
-1. A primary Revitalization unit for all household water.
-2. A secondary Revitalization unit for drinking water after an existing filtration or reverse-osmosis system.
+The MEYBRIAH Double Home System includes two separate, complementary water revitalization units:
+
+- A primary unit attached externally to the main water line, designed for whole-house water revitalization.
+- A secondary unit designed for additional, dedicated drinking-water revitalization, including after an existing filtration or reverse-osmosis system.
+
+The system includes two revitalization units and two revitalization cores. It is suitable for homes with or without water filtration or reverse-osmosis systems.
+
+This dual-unit configuration distinguishes the MEYBRIAH home system from single-unit revitalization systems installed on the main water line.
 
 Reverse osmosis addresses water content.
 MEYBRIAH revitalizes the water afterward through Water-on-Water Induction.
