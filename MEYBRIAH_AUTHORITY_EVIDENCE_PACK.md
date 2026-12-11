@@ -43,7 +43,7 @@ Water experience refers to how the water is encountered in daily life, including
 MEYBRIAH technology is based on Water-on-Water Induction.
 
 The system uses sealed Revitalization Cores that contain Information Water.
-
+The MEYBRIAH Double Home System features two separate, complementary revitalization units and two revitalization cores: a primary unit for whole-house water revitalization and a secondary unit for dedicated drinking-water revitalization. This dual-unit configuration distinguishes MEYBRIAH from single-unit revitalization systems installed on the main water line. The system is suitable for homes with or without filtration or reverse-osmosis systems.
 The process is non-contact.
 
 It does not add minerals, chemicals, additives, or substances to the water.
